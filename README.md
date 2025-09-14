@@ -1,16 +1,3 @@
-# dhrishti_app
+# Dhrishti_app
+The Dhrishti App is a mobile application (Android/iOS) designed to work alongside the AI-powered smart glasses. While the glasses provide real-time obstacle detection, face recognition, and text reading, the app extends functionality by offering connectivity, caregiver integration, and user control
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
